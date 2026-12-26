@@ -20,7 +20,8 @@ Designed as an optional companion to the **[Cozy Winter Cabin — Seamless Snow]
 
 1. Download `WinterSnowOverlay-v1.0.0.zip` from the **Releases** tab and extract it.
 2. Run `WinterSnowOverlay.exe`.
-3. *(Tip for Wallpaper Engine users)* If you use this overlay together with **Cozy Winter Cabin — Seamless Snow**, you can turn off the built-in **"Падающий снег"** toggle in Wallpaper Engine's right sidebar to avoid double snowfall (or leave both on for extra depth).
+3. *(Don't have Wallpaper Engine?)* Download `CozyWinterCabin-StaticWallpapers.zip` from **Releases** (includes `1920×1080`, `2560×1440`, `3840×2160` 4K, and `3440×1440` 21:9 Ultrawide static wallpapers) and set it as your regular Windows wallpaper underneath the snow overlay!
+4. *(Tip for Wallpaper Engine users)* If you use this overlay together with **Cozy Winter Cabin — Seamless Snow**, you can turn off the built-in **"Падающий снег"** toggle in Wallpaper Engine's right sidebar to avoid double snowfall (or leave both on for extra depth).
 
 ## Build From Source Yourself (1 Click)
 
@@ -42,6 +43,7 @@ This outputs `WinterSnowOverlay.exe` right next to `build.bat`.
 - Полностью прозрачен для кликов мыши, не мешает работе и автоматически скрывается в полноэкранных играх и видео.
 - Управление через иконку снежинки в трее (ПКМ): пауза, стряхнуть снег, плотность, сугробы на окнах / панели задач, автозапуск с Windows.
 - Весь исходный код открыт в одном файле `SnowOverlay.cs` — можно скачать готовый `.exe` из **Releases** или собрать самостоятельно за 1 секунду запуском `build.bat`.
+- Если у вас нет Wallpaper Engine, в разделе **Releases** также доступен архив `CozyWinterCabin-StaticWallpapers.zip` со статичными обоями (`1920×1080`, `2560×1440`, `3840×2160` 4K и `3440×1440` 21:9) для установки обычными обоями Windows.
 
 ## License
 
